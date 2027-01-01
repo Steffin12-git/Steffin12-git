@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Steffin Thomas</h1>
-<h3 align="center">Data Engineer | Analyst | Data Enthusiast from Kerala, India 🇮🇳</h3>
+<h3 align="center">AI Data Engineer | Data pipelines, warehouses and analytics | Kerala, India 🇮🇳</h3>
 
 <!-- Typing animation -->
 <!-- Typing animation -->
 <p align="center">
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&pause=1000&color=0e75b6&center=true&vCenter=true&width=650&lines=Data+Engineer+%7C+Analytics+%7C+Cloud;Building+ETL+Pipelines+%7C+Real-time+Data+Systems;Turning+Raw+Data+into+Business+Decisions;SQL+%7C+Python+%7C+BigQuery+%7C+Power+BI;Learning+Something+New+Every+Day" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&pause=1000&color=0e75b6&center=true&vCenter=true&width=650&lines=AI+Data+Engineer;Data+Pipelines+%7C+Warehouses+%7C+Analytics;Turning+Complex+Data+into+Business+Advantage;Python+%7C+SQL+%7C+BigQuery+%7C+dbt+%7C+AWS+%7C+Power+BI" />
 </a>
 </p>
 
@@ -17,48 +17,27 @@
 
 ---
 
-### 🚀 About Me
+### 🚀 Profile
 
-- 🔭 I’m currently working on **end-to-end data systems (ETL, pipelines, analytics, BI)**
-- ⚙️ My role says **Data Engineer**, but I work across:
-  - Data Engineering 🏗️  
-  - Data Analysis 📊  
-  - Data Science 🤖  
-- ☁️ Working with **Cloud-based data platforms (BigQuery, pipelines, orchestration)**
-- 📈 Building **real-world data pipelines, dashboards & analytics systems**
-- 🧠 Always learning **better ways to move, transform, and understand data**
+Data engineer who builds data pipelines and warehouses that collect, clean and deliver business data, so teams get numbers they can trust and AI tools get data they can use. Currently Data Engineer 1 at eComSuite.
 
----
-### 🧠 What I Actually Do (Real Work 😄)
-
-- Build **ETL pipelines from raw → analytics-ready data**
-- Work with **Amazon data Stream data**
-- Design **optimized data models for BI tools**
-- Handle **data ingestion, transformation, aggregation**
-- Create **hourly + range-based analytics systems**
-- Work on **data quality, deduplication, validation**
-- Build **automated pipelines using orchestration tools**
-- Optimize queries for **performance & scalability**
-
----  
-
-### 🌱 Currently Learning
-
-- Advanced Data Engineering Patterns  
-- Scalable Data Pipelines & Architecture  
-- Machine Learning (practical use in data workflows)  
-- Real-time & streaming systems  
-- Cloud-native data engineering  
+- **Data engineering:** near real-time and scheduled pipelines on AWS with Python and SQL
+- **Data modelling:** tested warehouse models in BigQuery with dbt
+- **Analytics:** KPIs, Power BI dashboards and automated alerts
+- **AI integration:** RAG and MCP tools that connect AI assistants to business data
 
 ---
 
-### ⚡ Fun Stuff
+### 📂 Selected Projects
 
-- 🧩 I don’t just analyze data — I **debug its personality**
-- 🕵️ Sometimes data is wrong… I **interrogate it until it confesses**
-- ⚡ Turning messy data into insights feels like **solving a puzzle**
-- 🚀 I enjoy building systems that make data **just work automatically**
-- ☕ Most pipelines are built with **SQL + Python + coffee**
+| Project | What it shows |
+| --- | --- |
+| [Azure E-Commerce Data Platform](https://github.com/Steffin12-git/Brazilian-E-Commerce-project) | Data Factory, Databricks (PySpark), Synapse, Power BI |
+| [Bank Marketing Lead Scoring](https://github.com/Steffin12-git/Marketing-Campaign-Optimization) | Statistics, XGBoost, FastAPI, Power BI |
+| [Hospitality Revenue Analytics](https://github.com/Steffin12-git/hospitality-revenue-analysis) | Power BI, DAX, star schema |
+| [EV Market Entry Strategy](https://github.com/Steffin12-git/Automotive_project) | Power BI, DAX, market analysis |
+| [COVID-19 Data Pipeline](https://github.com/Steffin12-git/Live-Covid19-Project) | Python ETL, SQLite, Power BI |
+| [SQL Server Data Warehouse](https://github.com/Steffin12-git/SQL-Data-warehouse-project) (in progress) | T-SQL, bulk loading, warehouse design |
 
 ---
 
@@ -93,9 +72,6 @@
 <!-- Cloud & Data -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="50"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" width="50"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" width="50"/>
 
 <!-- Analytics & Processing -->
@@ -108,7 +84,7 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="50"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="50"/>
 
-<!-- Web (your bonus skills) -->
+<!-- Web -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="50"/>
 
